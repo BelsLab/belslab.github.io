@@ -1,0 +1,67 @@
+[
+  {
+    "id": "turboweave",
+    "name": "TurboWEAVE",
+    "accent": "WEAVE",
+    "description": "A language and execution infrastructure project built around WEAVE.",
+    "repository": "https://github.com/BelsLab/TurboWEAVE",
+    "page": "turboweave.html",
+    "published": true,
+    "featured": true,
+    "sections": [
+      {
+        "title": "WEAVE",
+        "icon": "code",
+        "description": "The language layer. Define how programs are expressed, structured and analyzed."
+      },
+      {
+        "title": "Execution",
+        "icon": "cpu",
+        "description": "The execution layer. Develop the architecture that connects language semantics to program execution."
+      },
+      {
+        "title": "Libraries",
+        "icon": "layers",
+        "description": "The ecosystem layer. Build reusable interfaces, libraries and developer tooling around WEAVE."
+      }
+    ],
+    "intro": "TurboWEAVE brings language design, execution infrastructure and a library ecosystem into one engineering project. Its focus is the relationship between the language developers write and the systems that execute it.",
+    "architecture": [
+      {
+        "title": "Language",
+        "icon": "code",
+        "description": "Source and semantics"
+      },
+      {
+        "title": "Analysis",
+        "icon": "workflow",
+        "description": "Program representation"
+      },
+      {
+        "title": "Execution",
+        "icon": "cpu",
+        "description": "Execution infrastructure"
+      },
+      {
+        "title": "Ecosystem",
+        "icon": "box",
+        "description": "Libraries and tooling"
+      }
+    ],
+    "direction": [
+      {
+        "title": "Language completeness",
+        "description": "Develop the language and its supporting analysis."
+      },
+      {
+        "title": "Execution architecture",
+        "description": "Refine the infrastructure and verify its behavior."
+      },
+      {
+        "title": "Developer experience",
+        "description": "Expand libraries, documentation and tooling."
+      }
+    ],
+    "cta": "Explore the source and follow the development of TurboWEAVE."
+  }
+]
