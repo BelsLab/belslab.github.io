@@ -20,9 +20,7 @@ html.notice-open{overflow:hidden}
 .notice.open .notice-card::after{animation:notice-shimmer 1.5s .35s cubic-bezier(.16,1,.3,1) both}
 .notice-line{position:absolute;top:0;left:0;width:100%;height:2px;background:linear-gradient(90deg,var(--accent),#f5ffd0,var(--accent));transform:scaleX(0);transform-origin:left}
 .notice.open .notice-line{animation:notice-line .9s .15s cubic-bezier(.16,1,.3,1) both}
-.notice-head{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.notice-badge{display:inline-flex;align-items:center;gap:9px;padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:#ffffff08;font-size:12px;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:#d9dccd}
-.notice-badge i{width:7px;height:7px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 0 #d5fa5580;animation:notice-pulse 1.9s ease-out infinite}
+.notice-head{display:flex;align-items:center;gap:16px}
 .notice-icon{position:relative;display:grid;place-items:center;width:58px;height:58px;flex-shrink:0;border:1px solid #d5fa5545;border-radius:50%;background:#d5fa5510;color:var(--accent)}
 .notice-icon::after{content:'';position:absolute;inset:-1px;border:1px solid #d5fa5566;border-radius:50%;animation:notice-ring 2.6s ease-out infinite}
 .notice-lock{width:26px;height:26px}
@@ -38,7 +36,6 @@ html.notice-open{overflow:hidden}
 @keyframes notice-glow{from{transform:translate(0,0) scale(.9);opacity:.7}to{transform:translate(-24px,18px) scale(1.15);opacity:1}}
 @keyframes notice-shimmer{to{transform:translateX(120%)}}
 @keyframes notice-line{to{transform:scaleX(1)}}
-@keyframes notice-pulse{0%{box-shadow:0 0 0 0 #d5fa5580}70%,100%{box-shadow:0 0 0 8px #d5fa5500}}
 @keyframes notice-ring{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.45);opacity:0}}
 @media(max-width:700px){.notice{padding:16px}.notice-card{padding:28px 22px}.notice-icon{width:48px;height:48px}.notice-lock{width:22px;height:22px}}
 @media(prefers-reduced-motion:reduce){.notice-head,.notice-card h2,.notice-card p,.notice-close,.notice-card{opacity:1;transform:none}}
