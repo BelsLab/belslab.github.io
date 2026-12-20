@@ -1,16 +1,15 @@
 [
   {
-    "id": "turboweave",
-    "name": "TurboWEAVE",
-    "accent": "WEAVE",
-    "description": "A language and execution infrastructure project built around WEAVE.",
-    "repository": "https://github.com/BelsLab/TurboWEAVE",
-    "page": "turboweave.html",
+    "id": "ordiv",
+    "name": "Ordiv",
+    "description": "A language and execution infrastructure project.",
+    "repository": "https://github.com/BelsLab/Ordiv",
+    "page": "ordiv.html",
     "published": true,
     "featured": true,
     "sections": [
       {
-        "title": "WEAVE",
+        "title": "Ordiv",
         "icon": "code",
         "description": "The language layer. Define how programs are expressed, structured and analyzed."
       },
@@ -22,10 +21,10 @@
       {
         "title": "Libraries",
         "icon": "layers",
-        "description": "The ecosystem layer. Build reusable interfaces, libraries and developer tooling around WEAVE."
+        "description": "The ecosystem layer. Build reusable interfaces, libraries and developer tooling around Ordiv."
       }
     ],
-    "intro": "TurboWEAVE brings language design, execution infrastructure and a library ecosystem into one engineering project. Its focus is the relationship between the language developers write and the systems that execute it.",
+    "intro": "Ordiv brings language design, execution infrastructure and a library ecosystem into one engineering project. Its focus is the relationship between the language developers write and the systems that execute it.",
     "architecture": [
       {
         "title": "Language",
@@ -62,6 +61,6 @@
         "description": "Expand libraries, documentation and tooling."
       }
     ],
-    "cta": "Explore the source and follow the development of TurboWEAVE."
+    "cta": "Explore the source and follow the development of Ordiv."
   }
 ]
